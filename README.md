@@ -1,2 +1,2 @@
-# VLSI-PROJECT
+# UP/DOWN VLSI-PROJECT
 4-bit UP/dOWM counter
