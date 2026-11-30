@@ -1,2 +1,2 @@
 # VLSI-PROJECT
-4-bit ALU design using verilog HTL
+4-bit UP/dOWM counter
